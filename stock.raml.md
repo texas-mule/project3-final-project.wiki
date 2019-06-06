@@ -30,8 +30,8 @@ title: Stock
                     "sharesOwned": 100.00
                   },
                   {
-                    "tickerSymbol": "AAPL",
-                    "name": "Apple Inc.",
+                    "tickerSymbol": "GOG",
+                    "name": "oo",
                     "stockPrice": 750.00,
                     "sharesOwned": 95.00
                   },
