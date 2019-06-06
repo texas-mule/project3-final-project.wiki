@@ -10,7 +10,9 @@ title: Expense
           {
             "name": "Fire Department",
             "amount": 800.00,
-            "date": "2019-04-01"
+            "date": "2019-04-01",
+            "description": "pencil",
+            "quantity": 30
           }
     responses:
       201:
@@ -21,12 +23,12 @@ title: Expense
           displayName: Start Date
           type: date-only
           description: Only show expenses starting on this date.
-          example: 2006-01-01
+          example: 2019-01-01
         end:
           displayName: End Date
           type: date-only
           description: Only show expenses ending on this date.
-          example: 2019-04-01
+          example: 2019-03-31
       responses:
         200:
           body:
@@ -34,38 +36,150 @@ title: Expense
               example: |
                 [
                   {
+                    "id": 4,
                     "name": "Fire Department",
                     "amount": 45.00,
-                    "date": "2019-04-01T00:00:00.000+0000"
+                    "date": "2019-04-01T00:00:00.000+0000",
+                    "description": "pencil",
+                    "quantity": 30
                   },
                   {
+                    "id": 3,
                     "name": "Fire Department",
                     "amount": 35.00,
-                    "date": "2019-01-01T00:00:00.000+0000"
+                    "date": "2019-01-01T00:00:00.000+0000",
+                    "description": "pencil",
+                    "quantity": 30
                   },
                   {
+                    "id": 2,
                     "name": "Fire Department",
                     "amount": 40.00,
-                    "date": "2018-10-01T00:00:00.000+0000"
+                    "date": "2018-10-01T00:00:00.000+0000",
+                    "description": "pencil",
+                    "quantity": 30
                   },
                   {
+                    "id": 1,
                     "name": "Fire Department",
                     "amount": 85.00,
-                    "date": "2018-07-01T00:00:00.000+0000"
+                    "date": "2018-07-01T00:00:00.000+0000",
+                    "description": "Ladder Truck",
+                    "quantity": 1
                   }
                 ]
-    /{date}:
+    /summary:
       get:
+        description: get expenses summarized over the time period
+        queryParameters:
+          start:
+            displayName: Start Date
+            type: date-only
+            description: Only show expenses starting on this date.
+            example: 2019-01-01
+          end:
+            displayName: End Date
+            type: date-only
+            description: Only show expenses ending on this date.
+            example: 2019-03-31
         responses:
           200:
             body:
               application/json:
                 example: |
+                  [
+                    {
+                      "name": "Fire Department",
+                      "amount": 120.00,
+                      "description": "pencil",
+                      "quantity": 90
+                    },
                     {
                       "name": "Fire Department",
                       "amount": 85.00,
-                      "date": "2018-07-01T00:00:00.000+0000"
+                      "description": "Ladder Truck",
+                      "quantity": 1
                     }
+                  ]
+    /{date}:
+      get:
+        description: get all expenses from the given date.
+        responses:
+          200:
+            body:
+              application/json:
+                example: |
+                  [
+                    {
+                      "id": 1,
+                      "name": "Fire Department",
+                      "amount": 85.00,
+                      "date": "2018-07-01T00:00:00.000+0000"
+                      "description": "Ladder Truck",
+                      "quantity": 1
+                    }
+                  ]
+    /{description}:
+      get:
+        description: get all expenses matching the given description.
+        queryParameters:
+          start:
+            displayName: Start Date
+            type: date-only
+            description: Only show expenses starting on this date.
+            example: 2019-01-01
+          end:
+            displayName: End Date
+            type: date-only
+            description: Only show expenses ending on this date.
+            example: 2019-03-31
+        responses:
+          200:
+            body:
+              application/json:
+                example: |
+                  [
+                    {
+                      "id": 4,
+                      "name": "Fire Department",
+                      "amount": 45.00,
+                      "date": "2019-04-01T00:00:00.000+0000",
+                      "description": "pencil",
+                      "quantity": 30
+                    },
+                    {
+                      "id": 3,
+                      "name": "Fire Department",
+                      "amount": 35.00,
+                      "date": "2019-01-01T00:00:00.000+0000",
+                      "description": "pencil",
+                      "quantity": 30
+                    },
+                    {
+                      "id": 2,
+                      "name": "Fire Department",
+                      "amount": 40.00,
+                      "date": "2018-10-01T00:00:00.000+0000",
+                      "description": "pencil",
+                      "quantity": 30
+                    }
+                  ]
+    /{id}:
+      get:
+        description: get expense by id.
+        responses:
+          200:
+            body:
+              application/json:
+                example: |
+                  {
+                    "id": 1,
+                    "name": "Fire Department",
+                    "amount": 85.00,
+                    "date": "2018-07-01T00:00:00.000+0000"
+                    "description": "Ladder Truck",
+                    "quantity": 1
+                  }
       put:
         description: overwrite an expense
         body:
