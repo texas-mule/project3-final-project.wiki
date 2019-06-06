@@ -20,12 +20,12 @@ title: Expense
         start:
           displayName: Start Date
           type: date-only
-          description: Only show expenses later than this date.
+          description: Only show expenses starting on this date.
           example: 2006-01-01
         end:
           displayName: End Date
           type: date-only
-          description: Only show expenses earlier than this date.
+          description: Only show expenses ending on this date.
           example: 2019-04-01
       responses:
         200:
