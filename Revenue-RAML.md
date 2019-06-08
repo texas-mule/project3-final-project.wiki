@@ -1,0 +1,167 @@
+```RAML
+#%RAML 1.0
+---
+
+title: RevenueAPI
+baseUri: https://api.127.0.0.1:8080/
+
+
+
+/SelectAll:
+  get:
+    description: This route takes gets all revenue entries from the database
+    responses:
+      200:
+        body:
+          application/json:
+            example: |
+              [{
+                "name": "fire",
+                "item": "truck",
+                "cost": 1000,
+                "date": "2019-06-07"
+                },
+                {
+                "name": "fire",
+                "item": "water",
+                "cost": 1123,
+                "date": "2019-05-05"
+                },
+                {
+                "name": "fire",
+                "item": "Life insurance",
+                "cost": 15000,
+                "date": "2019-06-03"
+                }]
+
+
+/AddRevenue:
+  /{name}:
+    /{cost}:
+      /{item}:
+        post:
+          description: This route adds a revenue entry to the database
+          responses:
+            200:
+              body:
+                application/json:
+                  example: |
+                    {
+                      "Status":"Completed"
+                      }
+
+/revenue:
+  /{name}:
+    get:
+      description: This route takes industry name as a uri param returns the revenue for the name
+      responses:
+        200:
+          body:
+            application/json:
+              example: |
+                   [ {
+                      "name": "fire",
+                      "item": "truck",
+                      "cost": 1000,
+                      "date": "2019-06-07"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "water",
+                      "cost": 1123,
+                      "date": "2019-05-05"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "Life insurance",
+                      "cost": 15000,
+                      "date": "2019-06-03"
+                      }]
+
+  /Abovecost:
+    /{int}:
+      get:
+        description: This route takes an amount as a uri param returns entries above it
+        responses:
+          200:
+            body:
+              application/json:
+                example: |
+                     [ {
+                      "name": "fire",
+                      "item": "truck",
+                      "cost": 1000,
+                      "date": "2019-06-07"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "water",
+                      "cost": 1123,
+                      "date": "2019-05-05"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "Life insurance",
+                      "cost": 15000,
+                      "date": "2019-06-03"
+                      }]
+
+  /betweenDates:
+    /{date1}:
+      /{date2}:
+        get:
+          description: This route takes a username as a uri param returns the portfolio for the user
+          responses:
+            200:
+              body:
+                application/json:
+                  example: |
+                      [ {
+                      "name": "fire",
+                      "item": "truck",
+                      "cost": 1000,
+                      "date": "2019-06-07"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "water",
+                      "cost": 1123,
+                      "date": "2019-05-05"
+                      },
+                      {
+                      "name": "fire",
+                      "item": "Life insurance",
+                      "cost": 15000,
+                      "date": "2019-06-03"
+                      }]
+ 
+  /Belowcost:
+    /{cost}:
+      get:
+        description: This route takes an amount as a uri param returns entries below it
+        responses:
+          200:
+            body:
+              application/json:
+                example: |
+                       [
+                        {
+                        "name": "fire",
+                        "item": "truck",
+                        "cost": 1000,
+                        "date": "2019-06-07"
+                        },
+                        {
+                        "name": "fire",
+                        "item": "water",
+                        "cost": 1123,
+                        "date": "2019-05-05"
+                        },
+                        {
+                        "name": "fire",
+                        "item": "Life insurance",
+                        "cost": 15000,
+                        "date": "2019-06-03"
+                        }
+                        ]
+```
