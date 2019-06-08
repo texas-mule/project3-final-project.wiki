@@ -101,7 +101,7 @@ title: Expense
                       "quantity": 1
                     }
                   ]
-    /{date}:
+    /date/{date}:
       get:
         description: get all expenses from the given date.
         responses:
@@ -119,7 +119,7 @@ title: Expense
                       "quantity": 1
                     }
                   ]
-    /{description}:
+    /description/{description}:
       get:
         description: get all expenses matching the given description.
         queryParameters:
@@ -164,7 +164,7 @@ title: Expense
                       "quantity": 30
                     }
                   ]
-    /{id}:
+    /id/{id}:
       get:
         description: get expense by id.
         responses:
