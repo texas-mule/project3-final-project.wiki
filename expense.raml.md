@@ -8,7 +8,7 @@ title: Expense
       application/json:
         example: |
           {
-            "name": "Fire Department",
+            "organization": "Fire Department",
             "amount": 800.00,
             "date": "2019-04-01",
             "description": "pencil",
@@ -36,36 +36,20 @@ title: Expense
               example: |
                 [
                   {
-                    "id": 4,
-                    "name": "Fire Department",
-                    "amount": 45.00,
-                    "date": "2019-04-01T00:00:00.000+0000",
-                    "description": "pencil",
-                    "quantity": 30
-                  },
-                  {
-                    "id": 3,
-                    "name": "Fire Department",
-                    "amount": 35.00,
-                    "date": "2019-01-01T00:00:00.000+0000",
-                    "description": "pencil",
-                    "quantity": 30
-                  },
-                  {
-                    "id": 2,
-                    "name": "Fire Department",
-                    "amount": 40.00,
-                    "date": "2018-10-01T00:00:00.000+0000",
-                    "description": "pencil",
-                    "quantity": 30
-                  },
-                  {
-                    "id": 1,
-                    "name": "Fire Department",
-                    "amount": 85.00,
-                    "date": "2018-07-01T00:00:00.000+0000",
+                    "id": 9,
+                    "organization": "Fire Department",
                     "description": "Ladder Truck",
-                    "quantity": 1
+                    "amount": 7435963.45,
+                    "date": "2019-06-08",
+                    "quantity": 4
+                  },
+                  {
+                    "id": 8,
+                    "organization": "Fire Department",
+                    "description": "Ladder Truck",
+                    "amount": 9015438.75,
+                    "date": "2019-06-09",
+                    "quantity": 8
                   }
                 ]
     /summary:
@@ -89,16 +73,10 @@ title: Expense
                 example: |
                   [
                     {
-                      "name": "Fire Department",
-                      "amount": 120.00,
-                      "description": "pencil",
-                      "quantity": 90
-                    },
-                    {
-                      "name": "Fire Department",
-                      "amount": 85.00,
+                      "organization": "Fire Department",
+                      "amount": "1.64514022E7",
                       "description": "Ladder Truck",
-                      "quantity": 1
+                      "quantity": 12
                     }
                   ]
     /date/{date}:
@@ -111,12 +89,12 @@ title: Expense
                 example: |
                   [
                     {
-                      "id": 1,
-                      "name": "Fire Department",
-                      "amount": 85.00,
-                      "date": "2018-07-01T00:00:00.000+0000"
+                      "id": 9,
+                      "organization": "Fire Department",
                       "description": "Ladder Truck",
-                      "quantity": 1
+                      "amount": 7435963.45,
+                      "date": "2019-06-08",
+                      "quantity": 4
                     }
                   ]
     /description/{description}:
