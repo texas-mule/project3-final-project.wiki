@@ -1,4 +1,4 @@
-```
+```RAML
 #%RAML 1.0
 title: Stock
 /stock:
