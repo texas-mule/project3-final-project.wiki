@@ -108,33 +108,43 @@ baseUri: https://api.127.0.0.1:8080/
                       }]
 
   /betweenDates:
-    /{date1}:
-      /{date2}:
-        get:
-          description: This route takes a username as a uri param returns the portfolio for the user
-          responses:
-            200:
-              body:
-                application/json:
-                  example: |
-                      [ {
-                      "name": "fire",
-                      "item": "truck",
-                      "cost": 1000,
-                      "date": "2019-06-07"
-                      },
-                      {
-                      "name": "fire",
-                      "item": "water",
-                      "cost": 1123,
-                      "date": "2019-05-05"
-                      },
-                      {
-                      "name": "fire",
-                      "item": "Life insurance",
-                      "cost": 15000,
-                      "date": "2019-06-03"
-                      }]
+    get:
+        queryParameters:
+          start:
+            displayName: Start Date
+            type: Date
+            example: 2019-06-07
+            required: true
+          end:
+            displayName: End Date
+            type: Date
+            example: 2019-05-05
+            required: true
+
+      description: This route takes a username as a uri param returns the portfolio for the user
+      responses:
+        200:
+          body:
+            application/json:
+              example: |
+                  [ {
+                  "name": "fire",
+                  "item": "truck",
+                  "cost": 1000,
+                  "date": "2019-06-07"
+                  },
+                  {
+                  "name": "fire",
+                  "item": "water",
+                  "cost": 1123,
+                  "date": "2019-05-05"
+                  },
+                  {
+                  "name": "fire",
+                  "item": "Life insurance",
+                  "cost": 15000,
+                  "date": "2019-06-03"
+                  }]
  
   /Belowcost:
     /{cost}:
