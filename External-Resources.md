@@ -20,6 +20,8 @@
 
 ### Jenkins:
 * [Jenkins cheat sheet quick reference](https://cdn.intellipaat.com/mediaFiles/2019/03/Jenkins-Cheat-Sheet.jpg)
+* [Jenkins, the Definitive Guide](https://www.bogotobogo.com/DevOps/Jenkins/images/Intro_install/jenkins-the-definitive-guide.pdf) A big ol' .pdf
+* [Jenkins user handbook](https://jenkins.io/user-handbook.pdf) Another big ol' .pdf
 
 
 ### JUnit:
