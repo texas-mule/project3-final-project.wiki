@@ -5,6 +5,7 @@
 * [Spring guides hub](https://spring.io/guides) Search for your specific Spring Module (Eureka, ect) here!
 * [Spring Guide: Consuming RESTful Web Services](https://spring.io/guides/gs/consuming-rest/)
 * [Jackson ObjectMapper class tutorial](https://www.baeldung.com/jackson-object-mapper-tutorial)  (working with JSON)
+* [Bealdung Spring Micro-courses ](https://www.baeldung.com/start-here)
 
 ### Mule:
 * ['Making My first API' step by step walkthrough](https://developer.mulesoft.com/guides/quick-start/designing-your-first-api) (requires free account, but still very useful)
