@@ -9,6 +9,11 @@
 * [Useful eclipse keyboard shortcuts](https://4.bp.blogspot.com/-if7ea4AOO6E/W_ohNhno4sI/AAAAAAAAMqY/ba2s5YpmQDUnpc6RGL7pjhRK_npPj9F0gCLcBGAs/s640/Eclipse%2BShortcut%2Bfor%2BJava%2BProgrammers.jpg)
 
 
+### Mule:
+* [Mule DataWeave Cookbook](https://docs.mulesoft.com/mule-runtime/4.2/dataweave-cookbook)
+* [MLE (Mule Expression Language) cheat sheet](https://blogs.mulesoft.com/wp-content/uploads/2013/01/cheat-sheet-mel-4.pdf)
+
+
 ### Jenkins:
 * [Jenkins Cheat Sheet quick reference](https://cdn.intellipaat.com/mediaFiles/2019/03/Jenkins-Cheat-Sheet.jpg)
 
