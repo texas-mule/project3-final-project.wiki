@@ -1,0 +1,13 @@
+### Spring:
+* [Getting Started: make a Spring Boot project from scratch](https://spring.io/guides/gs/spring-boot/)
+* [Spring Initializr, a quickstart project generation tool.](https://start.spring.io/)
+* [Spring quick reference 'cheat sheet', important @annotations](http://files.zeroturnaround.com/pdf/zt_spring_annotations_cheat_sheet.pdf)
+* [Spring guides hub](https://spring.io/guides) Search for your specific Spring Module (Eureka, ect) here!
+
+
+### Eclipse:
+* [Useful eclipse keyboard shortcuts](https://4.bp.blogspot.com/-if7ea4AOO6E/W_ohNhno4sI/AAAAAAAAMqY/ba2s5YpmQDUnpc6RGL7pjhRK_npPj9F0gCLcBGAs/s640/Eclipse%2BShortcut%2Bfor%2BJava%2BProgrammers.jpg)
+
+
+### Jenkins:
+* [Jenkins Cheat Sheet quick reference](https://cdn.intellipaat.com/mediaFiles/2019/03/Jenkins-Cheat-Sheet.jpg)
