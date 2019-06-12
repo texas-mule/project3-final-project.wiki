@@ -1,22 +1,25 @@
 ### Spring:
 * [Getting Started: make a Spring Boot project from scratch](https://spring.io/guides/gs/spring-boot/)
 * [Spring Initializr, a quickstart project generation tool.](https://start.spring.io/)
-* [Spring quick reference 'cheat sheet', important @annotations](http://files.zeroturnaround.com/pdf/zt_spring_annotations_cheat_sheet.pdf)
+* [Spring quick reference 'cheat sheet'](http://files.zeroturnaround.com/pdf/zt_spring_annotations_cheat_sheet.pdf)  important @annotations, ect
 * [Spring guides hub](https://spring.io/guides) Search for your specific Spring Module (Eureka, ect) here!
+
+### Mule:
+* ['Making My first API' step by step walkthrough](https://developer.mulesoft.com/guides/quick-start/designing-your-first-api) (requires free account, but still very useful)
+* [Mule DataWeave Cookbook](https://docs.mulesoft.com/mule-runtime/4.2/dataweave-cookbook)
+* [MLE (Mule Expression Language) cheat sheet](https://blogs.mulesoft.com/wp-content/uploads/2013/01/cheat-sheet-mel-4.pdf)
+* [Mule documentation home/hub](https://docs.mulesoft.com/general/) Search for stuff here!
 
 
 ### Eclipse:
 * [Useful eclipse keyboard shortcuts](https://4.bp.blogspot.com/-if7ea4AOO6E/W_ohNhno4sI/AAAAAAAAMqY/ba2s5YpmQDUnpc6RGL7pjhRK_npPj9F0gCLcBGAs/s640/Eclipse%2BShortcut%2Bfor%2BJava%2BProgrammers.jpg)
 
 
-### Mule:
-* [Mule DataWeave Cookbook](https://docs.mulesoft.com/mule-runtime/4.2/dataweave-cookbook)
-* [MLE (Mule Expression Language) cheat sheet](https://blogs.mulesoft.com/wp-content/uploads/2013/01/cheat-sheet-mel-4.pdf)
-
 
 ### Jenkins:
-* [Jenkins Cheat Sheet quick reference](https://cdn.intellipaat.com/mediaFiles/2019/03/Jenkins-Cheat-Sheet.jpg)
+* [Jenkins cheat sheet quick reference](https://cdn.intellipaat.com/mediaFiles/2019/03/Jenkins-Cheat-Sheet.jpg)
 
 
 ### JUnit:
 * [JUnit quick reference cheat sheet](https://jrebel.com/wp-content/uploads/2016/08/JUnit-cheat-sheet-v5.png)
+
