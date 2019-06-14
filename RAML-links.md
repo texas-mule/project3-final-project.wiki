@@ -1,4 +1,13 @@
-[microservices RAML](https://github.com/texas-mule/project3-final-project/blob/microservices/microservices/total.raml)
+Please note: These are links to where these lie in their own respective branches at time of edit. If the project structure changes, this may become useless. 
+
+
+***
+
+
+microservices RAML
+* [Total RAML](https://github.com/texas-mule/project3-final-project/blob/microservices/microservices/total.raml)
+* [Stock Service YML](https://github.com/texas-mule/project3-final-project/blob/microservices/microservices/stock-service/src/main/resources/application.yml)
+* [Quoting service application.properties](https://github.com/texas-mule/project3-final-project/blob/microservices/microservices/quoting-service/src/main/resources/application.properties)
 
 
 ***
