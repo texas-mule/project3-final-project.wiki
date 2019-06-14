@@ -8,15 +8,12 @@
 * [Jackson ObjectMapper class tutorial](https://www.baeldung.com/jackson-object-mapper-tutorial)  (working with JSON)
 * [Bealdung Spring Micro-courses ](https://www.baeldung.com/start-here)
 
+
 ### Mule:
 * ['Making My first API' step by step walkthrough](https://developer.mulesoft.com/guides/quick-start/designing-your-first-api) (requires free account, but still very useful)
 * [Mule DataWeave Cookbook](https://docs.mulesoft.com/mule-runtime/4.2/dataweave-cookbook)
 * [MLE (Mule Expression Language) cheat sheet](https://blogs.mulesoft.com/wp-content/uploads/2013/01/cheat-sheet-mel-4.pdf)
 * [Mule documentation home/hub](https://docs.mulesoft.com/general/) Search for stuff here!
-
-
-### Eclipse:
-* [Useful eclipse keyboard shortcuts](https://4.bp.blogspot.com/-if7ea4AOO6E/W_ohNhno4sI/AAAAAAAAMqY/ba2s5YpmQDUnpc6RGL7pjhRK_npPj9F0gCLcBGAs/s640/Eclipse%2BShortcut%2Bfor%2BJava%2BProgrammers.jpg)
 
 
 
@@ -25,6 +22,17 @@
 * [Jenkins, the Definitive Guide](https://www.bogotobogo.com/DevOps/Jenkins/images/Intro_install/jenkins-the-definitive-guide.pdf) A big ol' .pdf
 * [Jenkins user handbook](https://jenkins.io/user-handbook.pdf) Another big ol' .pdf
 * [The Jenkins handbook](https://jenkins.io/doc/book/) (Web version for easy link-hopping around)
+
+
+### GitHub:
+* [GitHub best practices video guides](https://resources.github.com/videos/github-best-practices/)
+* [10 quick best practices tips](https://datree.io/github-best-practices/)
+* [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) (a must know!)
+* [GitHub Tips and Tricks](https://laravel-news.com/github-tips-tricks) (productivity, ease of use, ect)
+
+
+### Eclipse:
+* [Useful eclipse keyboard shortcuts](https://4.bp.blogspot.com/-if7ea4AOO6E/W_ohNhno4sI/AAAAAAAAMqY/ba2s5YpmQDUnpc6RGL7pjhRK_npPj9F0gCLcBGAs/s640/Eclipse%2BShortcut%2Bfor%2BJava%2BProgrammers.jpg)
 
 
 ### JUnit:
