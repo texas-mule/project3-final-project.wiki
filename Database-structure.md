@@ -6,3 +6,15 @@ Initial query that generated table users is:
 
 
 ***
+
+<details><summary>DB1-backup_sql.txt</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
