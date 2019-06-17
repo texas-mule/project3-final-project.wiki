@@ -1,9 +1,3 @@
-Sample table users is used by sampleApplicationName to do blah blah
-
-Initial query that generated table users is:
-
-`create table users (id serial , name varchar(255), password varchar(255), balance float(2));`
-
 
 ***
 
@@ -98,13 +92,13 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 --
 -- PostgreSQL database dump complete
 --
-
-
 ```
 
 </p>
 </details>
 
+
+***
 
 <details><summary>public.revenue backup</summary>
 <p>
@@ -230,12 +224,12 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 --
 -- PostgreSQL database dump complete
 --
-
-
 ```
 
 </p>
 </details>
+
+***
 
 
 <details><summary>public.expenses backup</summary>
@@ -364,8 +358,6 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 --
 -- PostgreSQL database dump complete
 --
-
-
 ```
 
 </p>
