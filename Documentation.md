@@ -1,1 +1,6 @@
 Documentation includes RAML documentations, database structure, tips & tricks, and external resources.
+# Quick Navigation:
+| RAML | Database | Tips & Tricks  | External Resources |
+| :--------------------: |:-----------------------------:| :----:| :---------:|
+| [![qestion logo](https://github.com/ms3252/project3-final-project/blob/master/images/contributeLogo.png)](https://github.com/texas-mule/project3-final-project/wiki/Setup) | [![tool logo](https://github.com/ms3252/project3-final-project/blob/master/images/dbLogo.png)](https://github.com/texas-mule/project3-final-project/wiki/Setup) | [![tool logo](https://github.com/ms3252/project3-final-project/blob/master/images/LightLogo.png)](https://github.com/texas-mule/project3-final-project/wiki/Setup) | [![menu logo](https://github.com/ms3252/project3-final-project/blob/master/images/documentLogo.png)](https://github.com/texas-mule/project3-final-project/wiki/Setup)|
+| Introducing City Comptroller - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to setting up City Comptroller | Detailed technical documentation on City Comptroller and its parts |
