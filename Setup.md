@@ -1,4 +1,5 @@
 # Jenkins Setup
+* To set up Jenkins, you need to start with ...
 ## CI/CD Pipeline
 * CI- Continuous Integration: 
   * set up GitHub webhooks to integrate with GitHub on push
