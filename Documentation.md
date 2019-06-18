@@ -1,0 +1,1 @@
+Documentation includes RAML documentations, database structure, tips & tricks, and external resources.
