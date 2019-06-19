@@ -1,2 +1,5 @@
 ![City Comptroller Logo](https://github.com/ms3252/project3-final-project/blob/master/images/CCLogo.png) <br>
-[HOME](https://github.com/texas-mule/project3-final-project/wiki) <br> [GETTING STARTED](https://github.com/texas-mule/project3-final-project/wiki/Getting-Started) <br> [SETUP](https://github.com/texas-mule/project3-final-project/wiki/Setup) <br> [DOCUMENTATION](https://github.com/texas-mule/project3-final-project/wiki/Documentation)
+## City Comptroller
+[HOME](https://github.com/texas-mule/project3-final-project/wiki) <br> [GETTING STARTED](https://github.com/texas-mule/project3-final-project/wiki/Getting-Started) <br> [DOCUMENTATION](https://github.com/texas-mule/project3-final-project/wiki/Documentation) <br>
+ABOUT <br>
+COMMUNITY
