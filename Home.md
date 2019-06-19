@@ -1,9 +1,5 @@
 Welcome to City Comptroller - the Revature Mule Training project3-final-project! 
 This wiki is the main source of documentation for Java developers working with (or contributing to) the City Comptroller project during Revature's training in Mule. If this is your first time hearing about this project, we recommend starting with the [project overview](https://github.com/texas-mule/project3-final-project/wiki/Getting-Started).
-# Getting Started
-## How to get started with the City Comptroller project:
-For starters, it is best to first understand what is going on in City Comptroller presently. Below is a quick navigation guide to understanding this project and getting started. 
-
 # Quick Navigation:
 | About City Comptroller | Project & Community | Setup Guide  | Technical Documentation |
 | :--------------------: |:-----------------------------:| :----:| :---------:|
