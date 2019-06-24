@@ -2,21 +2,21 @@ City Comptroller is a Mule project integrating API applications built around fin
 
 <details>
 <summary>Contributors:</summary>
-<li><a ref="https://github.com/ms3252">Michelle Schooley</a>
-<li><a ref="https://github.com/Hill-Brandon-M">Brandon Hill</a>
-<li><a ref="https://github.com/HaydenHHuffines">Hayden</a>
-<li><a ref="https://github.com/AndyOrel90">Andres Orel</a>
-<li><a ref="https://github.com/JynFlyn">Eric</a>
-<li><a ref="https://github.com/joshparkerj">Josh Parker</a>
-<li><a ref="https://github.com/dwatson95">David Watson</a>
-<li><a ref="https://github.com/dwross123">David Ross</a>
-<li><a ref="https://github.com/devkala48">Devkala</a>
-<li><a ref="https://github.com/sweinhart">Stephen</a>
-<li><a ref="https://github.com/dopemo">Mohammad Kalifa</a>
-<li><a ref="https://github.com/Bow-Ties-Are-Cool">Randy Cornell</a>
-<li><a ref="https://github.com/rcpierz">Robert</a>
-<li><a ref="https://github.com/rmahal">Raj Mahal</a>
-<li><a ref="https://github.com/ShaunMGordon">Shaun</a>
-<li><a ref="https://github.com/nappingrn">Dylan</a>
-<li><a ref="https://github.com/Silverraptor">John</a>
+<li><a href="https://github.com/ms3252">Michelle Schooley</a>
+<li><a href="https://github.com/Hill-Brandon-M">Brandon Hill</a>
+<li><a href="https://github.com/HaydenHHuffines">Hayden Huffines</a>
+<li><a href="https://github.com/AndyOrel90">Andres Orellana</a>
+<li><a href="https://github.com/JynFlyn">Eric Zimmerhanzel</a>
+<li><a href="https://github.com/joshparkerj">Josh Parker</a>
+<li><a href="https://github.com/dwatson95">David Watson</a>
+<li><a href="https://github.com/dwross123">David Ross</a>
+<li><a href="https://github.com/devkala48">Devkala Gaha Magar</a>
+<li><a href="https://github.com/sweinhart">Stephen Weinhart</a>
+<li><a href="https://github.com/dopemo">Mohammad Khalifa</a>
+<li><a href="https://github.com/Bow-Ties-Are-Cool">Randy Cornell</a>
+<li><a href="https://github.com/rcpierz">Robert Pierz</a>
+<li><a href="https://github.com/rmahal">Raj Mahal</a>
+<li><a href="https://github.com/ShaunMGordon">Shaun Gordon</a>
+<li><a href="https://github.com/nappingrn">Dylan Troutman</a>
+<li><a href="https://github.com/Silverraptor">John Davis</a>
 </details>
