@@ -2,4 +2,4 @@
 ## City Comptroller
 [HOME](https://github.com/texas-mule/project3-final-project/wiki) <br> [GETTING STARTED](https://github.com/texas-mule/project3-final-project/wiki/Getting-Started) <br> [DOCUMENTATION](https://github.com/texas-mule/project3-final-project/wiki/Documentation) <br>
 [ABOUT](https://github.com/texas-mule/project3-final-project/wiki/About)<br>
-COMMUNITY
+[COMMUNITY](https://github.com/texas-mule/project3-final-project/wiki/Community)
